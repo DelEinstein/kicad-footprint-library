@@ -1,4 +1,4 @@
 *.lck
-/kicad-footprint-library/.history
+.history/
 *.bak
 *.kicad_prl
